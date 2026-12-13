@@ -23,5 +23,5 @@ jobs:
         env:
           cookie_javbus: ${{ secrets.cookie_javbus }}
         run: |
-          python3 ../BUS/javbus.py
+          python3 ../BUS-javbus/javbus.py
           
